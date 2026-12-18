@@ -22,6 +22,11 @@
 
 > **Verifiable Digital Sovereignty:** Both `INTERNET` and `ACCESS_NETWORK_STATE` permissions are completely omitted from the application manifest. Open **Android App Info → Permissions** on your device after installing to verify that Que physically cannot open a network socket.
 
+## Why Que Exists
+Que was built in response to constant data harvesting and surveillance across cloud AI services. Every time we speak into a cloud translator, our voices, conversations, and personal context are streamed to remote servers, logged, and monetized.
+
+**The future of AI belongs on-device: air-gapped, sovereign, independent, and privacy-first.** Que puts full speech recognition, neural translation, and multi-gender voice synthesis directly in your pocket—with zero network permissions and zero external dependencies.
+
 ## Supported Languages (10 End-to-End Spoken)
 - **Dual-Voice (Female & Male):** English, Spanish, French, German, Italian
 - **Single-Voice:** Portuguese, Russian, Hindi, Arabic (full RTL layout), Mandarin Chinese
