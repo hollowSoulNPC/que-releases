@@ -11,7 +11,7 @@
   </p>
 
   <p>
-    <a href="https://https://github.com/releases/tag/v0.27.0/releases/tag/v0.27.0">Download APK</a> •
+    <a href="https://github.com/releases/tag/v0.27.0/releases/tag/v0.27.0">Download APK</a> •
     <a href="PROJECT_OVERVIEW.md">Features & Security</a> •
     <a href="THIRD_PARTY_LICENSES.md">Third-Party Licenses</a> •
     <a href="LICENSE">EULA</a>
@@ -32,7 +32,7 @@
 - **Storage:** ~3.5 GB free space
 
 ## Download, Verification & Installation
-1. **Download:** Grab `Que-Offline-v0.27.0-release.apk` (~1.9 GB) from the [v0.27.0 Release Page](https://https://github.com/releases/tag/v0.27.0/releases/tag/v0.27.0).
+1. **Download:** Grab `Que-Offline-v0.27.0-release.apk` (~1.9 GB) from the [v0.27.0 Release Page](https://github.com/releases/tag/v0.27.0/releases/tag/v0.27.0).
 2. **Verify Authenticity:**
    - **APK SHA-256:** `b4e89e4cacb1da5112ce2a69d317078f29e05a4a96236efe1d44622e99ac8c67`
    - **Signing Certificate SHA-256:** `bf504818e2a60dd4f8db1968e891598ec47785e092fca6767aa771fde0a2813a`
