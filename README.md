@@ -39,12 +39,12 @@ Que was built in response to constant data harvesting and surveillance across cl
 ## Download, Verification & Installation
 1. **Download:** Grab `Que-Offline-v0.27.0-release.apk` (~1.9 GB) from the [v0.27.0 Release Page](https://github.com/releases/tag/v0.27.0/releases/tag/v0.27.0).
 2. **Verify Authenticity:**
-   - **APK SHA-256:** `b4e89e4cacb1da5112ce2a69d317078f29e05a4a96236efe1d44622e99ac8c67`
+   - **APK SHA-256:** `5a4d45f60b9a4d7f3b5ad3bd8ea4dba562a0098601934cb38c87c4824b796078`
    - **Signing Certificate SHA-256:** `bf504818e2a60dd4f8db1968e891598ec47785e092fca6767aa771fde0a2813a`
 3. **Sideload on Android:** Enable **Install unknown apps** for your file manager or LocalSend. Because Que is distributed outside Google Play, Android Play Protect displays a standard *"Unverified app / Unknown developer"* prompt—tap **Install anyway** to complete setup.
 
 ## Disclaimer
-**Provided AS-IS Without Warranty:** Que runs compact on-device neural models 100% offline. Automated translations may contain errors or omissions and are **not certified for medical, legal, financial, or life-safety emergency use**.
+**NO WARRANTY ("AS-IS"):** Que is provided **"AS IS"** and **"AS AVAILABLE"**, without warranty of any kind, express or implied, including merchantability, fitness for a particular purpose, accuracy, reliability, or non-infringement. **NOT FOR MEDICAL, LEGAL, FINANCIAL, OR EMERGENCY USE:** Que relies on compact, probabilistic on-device neural models (`whisper.cpp` and `Gemma-3-1B-IT`) that can hallucinate, omit words, or mistranslate meaning, and is strictly for informal conversational use. Nothing produced by Que constitutes professional medical, legal, or financial advice. To the maximum extent permitted by law, Michael Hewson trading as Benchcroft shall not be liable for any direct, indirect, incidental, special, consequential, or exemplary damages arising from the use or inability to use Que *(except where liability cannot be excluded under applicable law)*. See [SECURITY_WHITEPAPER.md](SECURITY_WHITEPAPER.md).
 
 ---
 Copyright (c) 2026 Michael Hewson trading as Benchcroft. All rights reserved.
