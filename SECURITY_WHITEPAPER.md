@@ -34,9 +34,9 @@ Cloud-based speech-to-speech translation tools require users to transmit raw voi
 ## 4. Independent Verification Guide
 ```bash
 sha256sum Que-Offline-v0.27.0-release.apk
-# Expected: $NEW_HASH
+# Expected: 5a4d45f60b9a4d7f3b5ad3bd8ea4dba562a0098601934cb38c87c4824b796078
 apksigner verify --print-certs Que-Offline-v0.27.0-release.apk
-# Expected Signer SHA-256: bf504818e2a60dd4f8db1968e891598ec47785e092fca6767aa771fde0a2813a
+# Expected Signer SHA-256: fc957e5e7bb0d98affe212a662080387efd6db9d32694deb2dafd36b9d0025f0
 apkanalyzer manifest permissions Que-Offline-v0.27.0-release.apk
 # Expected: android.permission.RECORD_AUDIO (only)
 ```
