@@ -11,7 +11,7 @@ Copyright (c) 2022 OpenAI
 Licensed under the MIT License.
 
 ## 3. Google Gemma 3 1B IT Weights — translator.gguf (Gemma Terms of Use)
-Gemma is provided under and subject to the Gemma Terms of Use found at ai.google.dev/gemma/terms.
+Gemma is provided under and subject to the Gemma Terms of Use found at gemma.ai/resources/terms.
 - Users and redistributors must comply with the Gemma Prohibited Use Policy.
 - Weights are quantized to Q4_K_M GGUF format for on-device llama.cpp execution.
 
