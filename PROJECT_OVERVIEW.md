@@ -1,5 +1,8 @@
 # Que — Project Overview, Security Posture & Market Positioning
 
+## Mission & Vision
+Que was built in response to constant data harvesting and surveillance across cloud AI services. The future of AI belongs on-device: **air-gapped, sovereign, independent, and privacy-first.**
+
 ## 1. Project Rundown
 
 Que is a 100% air-gapped, offline speech-to-speech translator for Android ARM64 that runs speech recognition, neural translation, and multi-gender voice synthesis entirely on-device with zero internet permissions or cloud dependencies.
