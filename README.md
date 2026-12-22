@@ -72,4 +72,4 @@
 
 **Provided AS-IS Without Warranty:** On-device neural models can make errors and are strictly for informal conversational use—not medical, legal, financial, or emergency situations.
 
-Open Source under the Apache License 2.0 • Copyright 2026 Benchcroft (see [LICENSE](LICENSE) and [THIRD_PARTY_LICENSES.md](THIRD_PARTY_LICENSES.md)).
+Distributed under the Apache License 2.0 • Copyright 2026 Benchcroft (see [LICENSE](LICENSE), [NOTICE](NOTICE), and [THIRD_PARTY_LICENSES.md](THIRD_PARTY_LICENSES.md)). Official signed release binaries, modular plugin packs, and public documentation are published here; active source development is maintained in a private repository.
