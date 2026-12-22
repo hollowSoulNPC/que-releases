@@ -26,3 +26,8 @@ Licensed under the Apache License, Version 2.0.
 ### Upstream Source Availability (GPL-3.0 Data Compliance)
 - eSpeak NG source code & phoneme dictionary sources: https://github.com/espeak-ng/espeak-ng
 - Piper phonemize integration source: https://github.com/rhasspy/piper-phonemize
+
+### Additional Engines & Weights (v0.37.2)
+- **Tencent HY-MT1.5-1.8B (`translator.gguf`):** Tencent Hunyuan Community License
+- **Meta NLLB-200-distilled-600M (`nllb-200-600m.que-model`):** CC-BY-NC-4.0 (Meta AI)
+- **ONNX Runtime Android (`onnxruntime-android`):** MIT License (Microsoft)

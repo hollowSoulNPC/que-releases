@@ -5,11 +5,11 @@ Que was built in response to constant data harvesting and surveillance across cl
 
 ## 1. Project Rundown
 
-Que (`v0.27.0`) is a 100% air-gapped, offline speech-to-speech translator for Android ARM64 that runs speech recognition, neural translation, and multi-gender voice synthesis entirely on-device with zero internet permissions or cloud dependencies.
+Que (`v0.37.2`) is a 100% air-gapped, offline speech-to-speech translator for Android ARM64 that runs speech recognition, neural translation, and multi-gender voice synthesis entirely on-device with zero internet permissions or cloud dependencies.
 
 It turns an Android phone into a standalone, face-to-face interpreter across **10 major world languages**: English, Spanish, French, German, Italian, Portuguese, Russian, Hindi, Arabic, and Mandarin. Two people sit across from each other with the phone between them—the top panel is rotated 180 degrees for the guest, and the bottom panel sits upright (0 degrees) for the host.
 
-- **4-Thread Native C++ Inference Stack:** Combines `whisper.cpp` (4-thread ARM64 NEON Beam-2 STT), `llama.cpp` running `Gemma-3-1B-IT` across 4 threads (contextual neural translation), and `Sherpa-ONNX` running `Piper` VITS models (22.05 kHz neural voice output with dual Female and Male voices for English, Spanish, French, German, and Italian).
+- **4-Thread Native C++ Inference Stack:** Combines `whisper.cpp` (4-thread ARM64 NEON Beam-2 STT), `llama.cpp` running Tencent `HY-MT1.5-1.8B` across 4 threads (plus hot-swappable `.que-model` support for Meta `NLLB-200-distilled-600M` INT8 ONNX), and `Sherpa-ONNX` running `Piper` & `MMS` VITS neural voices across 5 built-in languages and modular `.que-lang` voice packs.
 - **Hands-Free Conversation Flow:** Features automatic silence detection (2.0-second VAD stop), 300 ms leading and 500 ms trailing audio padding so first and last syllables never clip, 350 ms `AudioTrack` playback drain protection, script-aware RTL Arabic typography, procedural dark-mode flags for all 10 locales, and a 3-voice LRU RAM cache that keeps memory stable (~2.15 GB `VmRSS` on 6 GB+ RAM devices).
 - **Single Self-Contained APK:** All weights (~1.9 GB total) are bundled directly inside the signed release APK—no account sign-up, no model downloads on first launch, and no background services.
 

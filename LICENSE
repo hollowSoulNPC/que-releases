@@ -1,8 +1,8 @@
 END-USER LICENSE AGREEMENT (EULA)
-Copyright (c) 2026 Michael Hewson trading as Benchcroft. All rights reserved.
+Copyright (c) 2026 Benchcroft. All rights reserved.
 
 1. Grant of License: Benchcroft grants you a personal, non-exclusive, non-transferable, revocable license to download, install, and use the Que compiled Android application ("Software") for personal or internal organizational communication.
-2. Restrictions: You may not decompile, reverse engineer, disassemble, modify, repackage, or redistribute the proprietary Software binaries or branding without prior written permission from Michael Hewson trading as Benchcroft, except to the extent permitted by applicable law or required by bundled open-source component licenses.
+2. Restrictions: You may not decompile, reverse engineer, disassemble, modify, repackage, or redistribute the proprietary Software binaries or branding without prior written permission from Benchcroft, except to the extent permitted by applicable law or required by bundled open-source component licenses.
 3. Gemma Model Use Restrictions (Mandatory): This Software bundles Google Gemma 3 1B IT weights ("Gemma"). You must not use Gemma or this Software for any restricted uses set forth in the Gemma Prohibited Use Policy at gemma.ai/resources/prohibited_use_policy, or in violation of applicable laws and regulations.
 4. Third-Party Components: Bundled open-source engines and AI model weights remain governed by their respective licenses in THIRD_PARTY_LICENSES.md and NOTICE.
 5. Disclaimer of Warranty: THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED. NOT CERTIFIED FOR MEDICAL, LEGAL, FINANCIAL, OR EMERGENCY USE.
