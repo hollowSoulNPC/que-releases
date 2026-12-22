@@ -5,7 +5,7 @@ Que was built in response to constant data harvesting and surveillance across cl
 
 ## 1. Project Rundown
 
-Que (`v0.37.2`) is a 100% air-gapped, offline speech-to-speech translator for Android ARM64 that runs speech recognition, neural translation, and multi-gender voice synthesis entirely on-device with zero internet permissions or cloud dependencies.
+Que (`v0.38.1`) is a 100% air-gapped, offline speech-to-speech translator for Android ARM64 that runs speech recognition, neural translation, and multi-gender voice synthesis entirely on-device with zero internet permissions or cloud dependencies.
 
 It turns an Android phone into a standalone, face-to-face interpreter across **10 major world languages**: English, Spanish, French, German, Italian, Portuguese, Russian, Hindi, Arabic, and Mandarin. Two people sit across from each other with the phone between them—the top panel is rotated 180 degrees for the guest, and the bottom panel sits upright (0 degrees) for the host.
 
