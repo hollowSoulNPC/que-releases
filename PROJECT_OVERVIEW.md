@@ -40,3 +40,21 @@ It turns an Android phone into a standalone, face-to-face interpreter across **1
 
 **Primary Distribution Channels:**
 - **GitHub Releases & Direct Sideload:** Ideal for privacy-focused users, travelers, and de-Googled Android communities (GrapheneOS and CalyxOS) seeking a verifiable, single-file offline interpreter with SHA-256 checksums.
+
+---
+
+## Competitive Positioning & Differentiation
+
+Que occupies a distinct niche as the only Android speech-to-speech translator offering an **OS-enforced, zero-network air-gap** alongside a built-in 176-language neural core and self-contained offline plugins.
+
+| Category / Alternative | Offline Capability | Network Permissions | Que's Advantage |
+| :--- | :--- | :--- | :--- |
+| **Open-Source Local Apps** (e.g., RTranslator) | Local Whisper + NLLB / LLM models | **Requires `INTERNET`** (in-app model downloads) | Que omits `INTERNET` completely—eliminating network attack surface via self-contained `.que-lang` / `.que-model` packs. |
+| **Big Tech Apps** (Google / Apple Translate) | Optional ~50 MB offline packs | **Requires `INTERNET`** + Google Play Services | Runs standalone on de-Googled OSes (GrapheneOS / CalyxOS) with zero dependency on `com.google.android.tts` or cloud accounts. |
+| **Commercial Subscription Apps** (iTranslate, MS Translator) | Paid-tier offline packs | **Requires `INTERNET`** (accounts & telemetry) | 100% open-source (`Apache-2.0`), zero subscriptions, and zero telemetry collection. |
+| **Dedicated Hardware** (Pocketalk, Vasco, Timekettle) | Mixed (cloud-dependent for full coverage) | **Cloud / eSIM dependent** (£150–£400 hardware) | Delivers 176-language translation and 59 voice packs directly on the user's existing Android handset at zero hardware cost. |
+
+### Core Strategic Pillars
+- **Kernel-Enforced Air-Gap:** Omitting `INTERNET` and `ACCESS_NETWORK_STATE` from `AndroidManifest.xml` guarantees at the OS permission level that voice biometrics and transcripts never leave the device.
+- **De-Googled Android Native:** Engineered specifically to run without Google Play Services, cloud TTS engines, or proprietary vendor SDKs.
+- **Zero-Server Modularity:** Combines an out-of-the-box 176-language `NLLB-200` core with SHA-256 verified `.que-lang` voice packs and hot-swappable `.que-model` translation engines.
