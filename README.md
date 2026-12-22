@@ -4,7 +4,7 @@
   <p><strong>Zero internet permissions. Zero cloud. 5 built-in languages + modular offline voice and translation plugins.</strong></p>
 
   <p>
-    <a href="../../releases/tag/v0.37.3">Download Release v0.37.3</a> •
+    <a href="../../releases/tag/v0.38.1">Download Release v0.38.1</a> •
     <a href="#how-to-install--use-plugins">How-To Guide</a> •
     <a href="PROJECT_OVERVIEW.md">Overview</a> •
     <a href="SECURITY_WHITEPAPER.md">Security</a> •
@@ -16,17 +16,17 @@
 
 > **Air-Gapped Design:** `INTERNET` and `ACCESS_NETWORK_STATE` permissions are omitted from `AndroidManifest.xml`. Verify in **Android App Info → Permissions** that Que cannot open network sockets.
 
-## Core Languages & Modular Plugins (13 Verified Languages)
+## Core Languages & Modular Plugins (176 Core Languages + 53 Voice Packs)
 
-- **Built-In Core (`HY-MT1.5-1.8B`):** English (`en`), Spanish (`es`), French (`fr`), Arabic (`ar`), Mandarin (`zh`) — ready immediately with zero downloads.
+- **Built-In Core (`Meta NLLB-200 (600M INT8)`):** English (`en`), Spanish (`es`), French (`fr`), Arabic (`ar`), Mandarin (`zh`) — ready immediately with zero downloads.
 - **Modular Voice Packs (`.que-lang`):** German (`de`), Hausa (`ha`), Hebrew (`he`), Hindi (`hi`), Italian (`it`), Portuguese (`pt`), Russian (`ru`), Yoruba (`yo`).
 - **Modular Engine Pack (`.que-model`):** Meta `NLLB-200-distilled-600M` INT8 ONNX (`nllb-200-600m.que-model`) for 200 languages including Yoruba and Hausa.
 
-### Release Assets (`v0.37.3`)
+### Release Assets (`v0.38.1`)
 
 | File | Size | SHA-256 Prefix |
 | :--- | :--- | :--- |
-| `Que-Offline-v0.37.3-release.apk` | 1713 MB | `14e625361e476e12...` |
+| `Que-Offline-v0.38.1-release.apk` | 1713 MB | `14e625361e476e12...` |
 | `german-de-v1.que-lang` | 60 MB | `66f1d16e09e34178...` |
 | `hausa-ha-v1.que-lang` | 108 MB | `e459d67a852e0b56...` |
 | `hebrew-he-v1.que-lang` | 60 MB | `646b086ab0b74db5...` |
@@ -41,24 +41,24 @@
 
 ## How to Install & Use Plugins
 
-### 1. Sideloading Que (`v0.37.3`)
-1. Download `Que-Offline-v0.37.3-release.apk` from the [v0.37.3 Release](../../releases/tag/v0.37.3) page (`arm64-v8a`, Android 8.0+, 6 GB+ RAM).
+### 1. Sideloading Que (`v0.38.1`)
+1. Download `Que-Offline-v0.38.1-release.apk` from the [v0.38.1 Release](../../releases/tag/v0.38.1) page (`arm64-v8a`, Android 8.0+, 6 GB+ RAM).
 2. Verify SHA-256 checksums before installing:
-   - **APK SHA-256:** `14e625361e476e1243d4001f93500f8f588c4b662334eebd6e042014d933377e`
+   - **APK SHA-256:** `76ff8bb34d9ee4d08922954976117db61e510782533f6ef8f001f10dbacd863a`
    - **Signing Key SHA-256:** `fc957e5e7bb0d98affe212a662080387efd6db9d32694deb2dafd36b9d0025f0`
 3. Open the APK in your file manager or LocalSend, allow **Install unknown apps**, and tap **Install anyway** on Play Protect's unknown-developer prompt.
 4. Launch Que, grant **Microphone** permission, and wait ~3 seconds for **`Offline Ready`**.
 
 ### 2. Adding Language Voice Packs (`.que-lang`)
-1. Download any `.que-lang` file from [Releases](../../releases/tag/v0.37.3) to your device.
+1. Download any `.que-lang` file from [Releases](../../releases/tag/v0.38.1) to your device.
 2. Open **Menu (`☰`) → Language Packs → Add Language** and pick the `.que-lang` file.
 3. Select the new language from either speaker pill and tap the mic to translate and speak offline.
 4. To remove a pack, tap the **Trash (`🗑`)** icon next to it under **Language Packs**.
 
 ### 3. Loading Translation Engine Packs (`.que-model`)
-1. Download `nllb-200-600m.que-model` from [Releases](../../releases/tag/v0.37.3) to your device.
+1. Download `nllb-200-600m.que-model` from [Releases](../../releases/tag/v0.38.1) to your device.
 2. Open **Menu (`☰`) → Translation Engine → Load Model** and select `nllb-200-600m.que-model`. Que automatically evicts the built-in model from RAM and loads NLLB-200 (~3.5s).
-3. Tap the **Trash (`🗑`)** icon next to the loaded engine at any time to evict it and reload the built-in `HY-MT1.5-1.8B` core engine.
+3. Tap the **Trash (`🗑`)** icon next to the loaded engine at any time to evict it and reload the built-in `Meta NLLB-200 (600M INT8)` core engine.
 
 ---
 
