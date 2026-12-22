@@ -62,7 +62,13 @@
 
 ---
 
-## Disclaimer & License
+## Disclaimer & Limitation of Liability
+
+- **Provided "AS IS" Without Warranty:** This software and all neural model packs are provided strictly "AS IS" without any express or implied warranties of accuracy, completeness, reliability, or fitness for a particular purpose.
+- **Not Certified for High-Stakes Use:** Automated offline speech recognition and machine translation can produce errors or omissions. Do not use this app for medical, legal, financial, aviation, law enforcement, or life-safety emergencies; always consult a qualified human interpreter.
+- **Limitation of Liability:** To the fullest extent permitted by applicable law, Benchcroft and its contributors shall not be liable for any direct, indirect, incidental, consequential, or special damages arising from use of or reliance on this software *(except where liability cannot be excluded under UK law, such as death or personal injury caused by proven negligence or fraud)*.
+
+## License
 
 **Provided AS-IS Without Warranty:** On-device neural models can make errors and are strictly for informal conversational use—not medical, legal, financial, or emergency situations.
 
