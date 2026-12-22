@@ -16,7 +16,7 @@ It turns an Android phone into a standalone, face-to-face interpreter across **1
 ## 2. Target Audience (Who It Is Built For)
 
 - **International Travelers & Off-Grid Adventurers:** Works in subway tunnels, remote mountain regions, flights, and countries with expensive roaming or restrictive firewalls.
-- **Healthcare, Legal & Social Workers:** Enables confidential intake interviews, triage, and client consultations without sending sensitive patient or legal audio to third-party cloud APIs.
+- **Community & Field Workers:** Enables basic, informal day-to-day communication and general orientation without sending audio to third-party cloud APIs *(not a substitute for certified medical or legal interpreters)*.
 - **Journalists, NGOs & Field Researchers:** Protects source confidentiality in regions with state surveillance or unreliable cellular infrastructure.
 - **Privacy-Conscious Everyday Users & De-Googled Android Communities (GrapheneOS / CalyxOS):** Designed for users who run hardened Android devices without Google Play Services or cloud speech engines.
 
