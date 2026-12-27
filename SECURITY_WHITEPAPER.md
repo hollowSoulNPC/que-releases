@@ -1,5 +1,5 @@
 # Que Security Architecture Whitepaper
-**Version 1.0 • December 2026 • Applies to Que Offline (`v0.38.5` / `arm64-v8a`)**
+**Version 1.0 • December 2026 • Applies to Que Offline (`v0.38.6` / `arm64-v8a`)**
 **Author:** Benchcroft Security Engineering
 
 ---
@@ -33,11 +33,11 @@ Cloud-based speech-to-speech translation tools require users to transmit raw voi
 
 ## 4. Independent Verification Guide
 ```bash
-sha256sum Que-Offline-v0.38.5-release.apk
-# Expected: 6e94a8cc3f6c796f733a9ab03bb204df34da4efd951d94fa655f29f79f8495f7
-apksigner verify --print-certs Que-Offline-v0.38.5-release.apk
+sha256sum Que-Offline-v0.38.6-release.apk
+# Expected: 243af10973b4fe28d74ee4b5252267b637ac6cddf6f2730b7318edc87a547c59
+apksigner verify --print-certs Que-Offline-v0.38.6-release.apk
 # Expected Signer SHA-256: fc957e5e7bb0d98affe212a662080387efd6db9d32694deb2dafd36b9d0025f0
-apkanalyzer manifest permissions Que-Offline-v0.38.5-release.apk
+apkanalyzer manifest permissions Que-Offline-v0.38.6-release.apk
 # Expected: android.permission.RECORD_AUDIO (only)
 ```
 
