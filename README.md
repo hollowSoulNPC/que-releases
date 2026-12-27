@@ -16,11 +16,10 @@
 
 > **Air-Gapped Design:** `INTERNET` and `ACCESS_NETWORK_STATE` permissions are omitted from `AndroidManifest.xml`. Verify in **Android App Info → Permissions** that Que cannot open network sockets.
 
-## Core Languages & Modular Plugins (5 Built-In Languages + 53 Voice Packs & 2 Model Engines)
+## Core Languages & Modular Plugins (5 Built-In Languages + 53 Voice Packs • 61 Core NLLB Locales)
 
 - **Built-In Core (`Meta NLLB-200 (600M INT8)`):** English (`en`), Spanish (`es`), French (`fr`), Arabic (`ar`), Mandarin (`zh`) — ready immediately with zero downloads.
 - **Modular Voice Packs (`.que-lang`):** German (`de`), Hausa (`ha`), Hebrew (`he`), Hindi (`hi`), Italian (`it`), Portuguese (`pt`), Russian (`ru`), Yoruba (`yo`).
-- **Modular Engine Pack (`.que-model`):** Meta `NLLB-200-distilled-600M` INT8 ONNX (`nllb-200-600m.que-model`) for 200 languages including Yoruba and Hausa.
 
 ### Release Assets (`v0.38.5`)
 
@@ -32,11 +31,9 @@
 | `hebrew-he-v1.que-lang` | 60 MB | `646b086ab0b74db5...` |
 | `hindi-hi-v1.que-lang` | 60 MB | `0adc01d092a848aa...` |
 | `italian-it-v1.que-lang` | 60 MB | `adab2cac1c61aaf0...` |
-| `nllb-200-600m.que-model` | 1124 MB | `6696907bcbb95b52...` |
 | `portuguese-pt-v1.que-lang` | 60 MB | `04becc4afb2630a6...` |
 | `russian-ru-v1.que-lang` | 60 MB | `1240c0b8559d56c9...` |
 | `yoruba-yo-v1.que-lang` | 114 MB | `9513f8fc0731f925...` |
-| `hy-mt1.5-1.8b.que-model` | 1.1 GB | `fbbc139f62083c7a...` |
 
 ---
 
