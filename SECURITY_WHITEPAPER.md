@@ -28,6 +28,7 @@ Cloud-based speech-to-speech translation tools require users to transmit raw voi
 * **Pre-Load SHA-256 Verification (`ModelIntegrity.kt`):** Extracted model assets are verified against 64-character SHA-256 sidecar digests before native C++ deserialization; any mismatch triggers automatic deletion and re-extraction from the signed APK.
 * **Prompt Isolation & Redacted Logs (`DebugTelemetry.kt`):** Spoken input is wrapped in `<source_text>` delimiters, diagnostic logs redact transcripts (`[REDACTED len=N]`), crash disk dumps are disabled, and users can enable `FLAG_SECURE` to block screenshots and screen recording.
 * **Release Binary Hardening:** Built with `isDebuggable = false`, `isMinifyEnabled = true` (R8), and `-O3 -DNDEBUG` native C++ flags.
+* **Anti-Hallucination & Silence Guardrails (`v0.38.6`):** Rejects low-energy silence captures (`peakRms < 350`) before STT, disables Whisper temperature fallback (`temperature_inc = 0.0f`, `no_speech_thold = 0.50f`, `entropy_thold = 2.20f`), and applies a `1.2f` repetition penalty with 3-gram loop breaking in NLLB-200 decoding.
 
 ---
 

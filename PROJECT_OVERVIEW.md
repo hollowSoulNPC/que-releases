@@ -12,6 +12,7 @@ It turns an Android phone into a standalone, face-to-face interpreter across **5
 - **4-Thread Native C++ Inference Stack:** Combines `whisper.cpp` (4-thread ARM64 NEON Beam-2 STT), `onnxruntime-android` running built-in `Meta NLLB-200 (600M INT8)` across 4 intra-op threads (`encoder.onnx` + `decoder.onnx`), plus `llama.cpp` (4 threads) for hot-swappable `.que-model` plugins (`HY-MT1.5-1.8B` or `TranslateGemma`), and `Sherpa-ONNX` running `Piper` & `MMS` VITS neural voices across 5 built-in languages and modular `.que-lang` voice packs.
 - **Hands-Free Conversation Flow:** Features automatic silence detection (2.0-second VAD stop), 300 ms leading and 500 ms trailing audio padding so first and last syllables never clip, 350 ms `AudioTrack` playback drain protection, script-aware RTL Arabic typography, procedural dark-mode Canvas flags, and a 3-voice LRU RAM cache that keeps memory stable (~2.15 GB `VmRSS` on 6 GB+ RAM devices).
 - **Single Self-Contained APK:** Core weights (~1.8 GB release APK) are bundled directly inside the signed release APK—no account sign-up, no model downloads on first launch, and no background services.
+- **Deterministic Anti-Hallucination Guardrails (`v0.38.6`):** Enforces a pre-STT low-energy silence gate (`peakRms < 350`), deterministic Whisper decoding (`temperature = 0.0f`, `temperature_inc = 0.0f`, `no_speech_thold = 0.50f`, `entropy_thold = 2.20f`, zero prompt bias), and NLLB-200 `1.2f` repetition penalty with 3-gram loop termination.
 
 ## 2. Target Audience (Who It Is Built For)
 
