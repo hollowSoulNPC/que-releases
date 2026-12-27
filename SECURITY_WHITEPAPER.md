@@ -5,14 +5,14 @@
 ---
 
 ## Executive Summary
-Cloud-based speech-to-speech translation tools require users to transmit raw voice biometrics, conversational transcripts, and device metadata across external networks to third-party inference servers. Que eliminates network-level data exfiltration by design. Built as a self-contained Android ARM64 application (`com.benchcroft.que`), Que executes automatic speech recognition (`whisper.cpp`), neural machine translation (`llama.cpp` + `Tencent HY-MT1.5-1.8B / Meta NLLB-200-600M`), and neural speech synthesis (`Sherpa-ONNX` + `Piper` VITS) entirely inside local device memory. By omitting all network permissions from `AndroidManifest.xml`, Que relies on the Android operating system kernel-enforced permission sandbox—rather than vendor privacy promises—to guarantee that spoken audio and translated text never leave the handset.
+Cloud-based speech-to-speech translation tools require users to transmit raw voice biometrics, conversational transcripts, and device metadata across external networks to third-party inference servers. Que eliminates network-level data exfiltration by design. Built as a self-contained Android ARM64 application (`com.benchcroft.que`), Que executes automatic speech recognition (`whisper.cpp`), neural machine translation (`onnxruntime-android` + built-in `Meta NLLB-200-600M INT8`, plus optional `llama.cpp` GGUF plugins), and neural speech synthesis (`Sherpa-ONNX` + `Piper` VITS) entirely inside local device memory. By omitting all network permissions from `AndroidManifest.xml`, Que relies on the Android operating system kernel-enforced permission sandbox—rather than vendor privacy promises—to guarantee that spoken audio and translated text never leave the handset.
 
 ---
 
 ## 1. Threat Model & Trust Boundaries
 * **Raw Voice Audio (PCM):** 16 kHz mono microphone input zeroized in C++ and Kotlin RAM immediately after transcription.
 * **Conversational Transcripts:** Ephemeral session state held strictly in volatile RAM (`android:allowBackup="false"`).
-* **Bundled Model Weights:** `ggml-base.bin`, `translator.gguf`, and `Piper` `.onnx` models (~1.9 GB) verified via signed APK `mmap` and pre-load SHA-256 checksums (`ModelIntegrity.kt`).
+* **Bundled Model Weights:** `ggml-base.bin` (148 MB), `nllb/` ONNX weights (1.15 GB), and `Piper` `.onnx` models (~1.8 GB APK) verified via signed APK `mmap` and pre-load SHA-256 checksums (`ModelIntegrity.kt`).
 
 ---
 
@@ -34,7 +34,7 @@ Cloud-based speech-to-speech translation tools require users to transmit raw voi
 ## 4. Independent Verification Guide
 ```bash
 sha256sum Que-Offline-v0.38.2-release.apk
-# Expected: 5a4d45f60b9a4d7f3b5ad3bd8ea4dba562a0098601934cb38c87c4824b796078
+# Expected: dcbfcdbd0df42b878520a2c2e69be4d08327ff053006c5218143fd8e718d38fb
 apksigner verify --print-certs Que-Offline-v0.38.2-release.apk
 # Expected Signer SHA-256: fc957e5e7bb0d98affe212a662080387efd6db9d32694deb2dafd36b9d0025f0
 apkanalyzer manifest permissions Que-Offline-v0.38.2-release.apk

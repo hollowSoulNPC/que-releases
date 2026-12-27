@@ -10,7 +10,7 @@ Licensed under the MIT License.
 Copyright (c) 2022 OpenAI
 Licensed under the MIT License.
 
-## 3. Google Gemma 3 1B IT Weights — translator.gguf (Gemma Terms of Use)
+## 3. Optional GGUF LLM Weights — .que-model Plugins (Gemma Terms of Use / Hunyuan License)
 Gemma is provided under and subject to the Gemma Terms of Use found at gemma.ai/resources/terms.
 - Users and redistributors must comply with the Gemma Prohibited Use Policy.
 - Weights are quantized to Q4_K_M GGUF format for on-device llama.cpp execution.
@@ -27,7 +27,7 @@ Licensed under the Apache License, Version 2.0.
 - eSpeak NG source code & phoneme dictionary sources: https://github.com/espeak-ng/espeak-ng
 - Piper phonemize integration source: https://github.com/rhasspy/piper-phonemize
 
-### Additional Engines & Weights (v0.37.2)
+### Core & Modular Engines (v0.38.2)
 - **Tencent HY-MT1.5-1.8B (`translator.gguf`):** Tencent Hunyuan Community License
 - **Meta NLLB-200-distilled-600M (`nllb-200-600m.que-model`):** CC-BY-NC-4.0 (Meta AI)
 - **ONNX Runtime Android (`onnxruntime-android`):** MIT License (Microsoft)
